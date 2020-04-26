@@ -3,7 +3,7 @@ Among the standard life on Terraria, you will also meet several allies and adver
 ### Keybrand Master
 Sells healing and mana potions throughout the game and even offers some materials to craft keybrands with.
 ### Moogle Merchant
-A mysterious travelling merchant who sells keybrands that can't be crafted, rumors say it sometimes even has a special keybrand in stock...
+A mysterious traveling merchant who sells synthesis materials and uncraftable keybrands, rumors say it sometimes even has a special keybrand in stock...
 ## Foes
 There cannot be light without darkness, and the world of Terraria is no different. However, it seems they're leaving the world alone... for now.
 ### Heartless

@@ -5,7 +5,10 @@ Below is a list of all the possible abilities that keybrands can have:
 These abilities can be found on any keybrand.
 
 **Defender:**
-When at or below 20% health, raises defense by 4
+When at or below 20% health, raises defense by 4.
+
+**Defender+:**
+When at or below 20% health, raises defense by 8.
 
 **Damage Control:**
 When at or below 20% health, halves damage taken.

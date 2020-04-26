@@ -2,6 +2,8 @@ Each keybrand has their own abilities that can confer supportive or unique effec
 
 Below is a list of all the possible abilities that keybrands can have:
 ## Universal Abilities
+These abilities can be found on any keybrand.
+
 **Defender:**
 When at or below 20% health, raises defense by 4
 
@@ -25,6 +27,7 @@ Increases mana regeneration by 50%/75% when at or below 20% health.
 Takes priority over MP Haste/Hastera.
 
 ## Keybrand Exclusive Abilities
+Some abilities are exclusive to certain keybrands and are usually quite powerful.
 ### Starlight
 **Damage Control+** (Starlight Level 2+):
 When at or below 50% health, halves damage taken.

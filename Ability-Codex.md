@@ -8,7 +8,7 @@ These abilities can be found on any keybrand.
 When at or below 20% health, raises defense by 4.
 
 **Defender+:**
-When at or below 20% health, raises defense by 10%.
+When at or below 20% health, raises defense by 5%.
 
 **Damage Control:**
 When at or below 20% health, halves damage taken.

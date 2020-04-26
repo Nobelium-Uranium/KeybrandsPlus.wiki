@@ -44,4 +44,4 @@ Increases mana regeneration by 50% when life regeneration is negative, stacks wi
 
 ### Moogle O' Glory
 **Munny Converter:**
-Keybrand does 7 extra damage per 77 Munny in inventory. Hitting enemies may drop extra Munny. Lose all Munny in inventory on death.
+Keybrand does 7 extra damage per 77 Munny in inventory. Hitting enemies may drop extra Munny. Lose all Munny in inventory on death. Something special happens when you have exactly 7777 Munny, no more no less.

@@ -1,0 +1,38 @@
+## Universal Abilities
+**Defender:**
+When at or below 20% health, raises defense by 4
+
+**Damage Control:**
+When at or below 20% health, halves damage taken.
+
+**Leaf Bracer:**
+Grants brief invincibility after healing.
+
+**MP Rage:**
+Restores mana by 1/3 of damage taken. (Min. 1MP)
+
+**Danger Bracer:**
+When reaching 20% or under health, creates a temporary barrier that deflects projectiles. If the projectile deals more damage than the keybrand you are currently using, it cannot be deflected. Certain projectiles are never deflected. Can take damage, and will break after taking too much damage. Dispelled when not using a keybrand with the Danger Bracer ability.
+
+**MP Haste/Hastera:**
+Increases mana regeneration by 10%/30%.
+
+**Critical MP Hastega/Hasteza:**
+Increases mana regeneration by 50%/75% when at or below 20% health.
+Takes priority over MP Haste/Hastera.
+
+## Keybrand Exclusive Abilities
+### Starlight
+**Damage Control+** (Starlight Level 2+):
+When at or below 50% health, halves damage taken.
+
+**MP Hastega** (Starlight Level 3):
+Increases mana regeneration by 50%.
+
+### Bleak Midnight
+**Dark Affinity:**
+Increases mana regeneration by 50% when life regeneration is negative, stacks with Critical MP Hasteza.
+
+### Moogle O' Glory
+**Munny Converter:**
+Keybrand does 1 extra damage per 25 Munny in inventory. Hitting enemies may drop extra Munny. Lose all Munny in inventory on death.

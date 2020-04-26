@@ -1,3 +1,6 @@
+Each keybrand has their own abilities that can confer supportive or unique effects.
+
+Below is a list of all the possible abilities that keybrands can have:
 ## Universal Abilities
 **Defender:**
 When at or below 20% health, raises defense by 4

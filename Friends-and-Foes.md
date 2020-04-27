@@ -5,7 +5,7 @@ Sells healing and mana potions throughout the game and even offers some material
 ### Moogle Merchant
 A mysterious traveling merchant who sells synthesis materials and uncraftable keybrands for Munny, rumors say it sometimes even has a special keybrand in stock...
 ## Foes
-There cannot be light without darkness, and the world of Terraria is no different. However, it seems they're leaving the world alone... for now.
+There cannot be light without darkness, and the world of Terraria is no different.
 ### Heartless
 Although they can be damaged by anything, they will only take 1/10th of the usual damage when hit by anything that isn't a keybrand.
 

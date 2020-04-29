@@ -31,6 +31,10 @@ Takes priority over MP Haste/Hastera.
 
 ## Keybrand Exclusive Abilities
 Some abilities are exclusive to certain keybrands and are usually quite powerful.
+### Chimera
+**MP Hasteza:**
+Increases mana regeneration by 75%
+
 ### Starlight
 **Damage Control+** (Starlight Level 2+):
 When at or below 50% health, halves damage taken.

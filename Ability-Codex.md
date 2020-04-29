@@ -33,7 +33,7 @@ Takes priority over MP Haste/Hastera.
 Some abilities are exclusive to certain keybrands and are usually quite powerful.
 ### Chimera
 **MP Hasteza:**
-Increases mana regeneration by 75%
+Increases mana regeneration by 75%.
 
 ### Starlight
 **Damage Control+** (Starlight Level 2+):

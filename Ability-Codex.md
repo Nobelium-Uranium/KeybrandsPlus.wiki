@@ -52,4 +52,4 @@ Keybrand does 7 extra damage per 77 Munny in inventory. Hitting enemies may drop
 
 ### Fenrir
 **Negative Combo:**
-Continually using this keybrand will cause it to stale, reducing damage dealt. Fresh attacks will always result in a critical hit.
+Fresh attacks will always result in a critical hit, but constantly using this keybrand will cause it to stale, reducing damage dealt.

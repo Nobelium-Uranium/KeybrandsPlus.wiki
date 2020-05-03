@@ -1,5 +1,22 @@
 Synthesis materials are a vital part of making and upgrading keybrands, among other items.
 
+Table of Contents:
+* [Mythril](#mythril)
+* [Brave](#brave)
+* [Writhing](#writhing)
+* [Sinister](#sinister)
+* [Lucid](#lucid)
+* [Pulsing](#pulsing)
+* [Blazing](#blazing)
+* [Frost](#frost)
+* [Lightning](#lightning)
+* [Twilight](#twilight)
+* [Betwixt](#betwixt)
+* [Hungry](#hungry)
+* [Soothing](#soothing)
+* [Wellspring](#wellspring)
+* [Other](#other)
+
 Below is a list of every type of synthesis material you can expect to find in the mod, and how to obtain them:
 ## Mythril
 ### Shard

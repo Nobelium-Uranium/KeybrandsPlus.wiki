@@ -1,1 +1,156 @@
+Synthesis materials are a vital part of making and upgrading keybrands, among other items.
+
+Below is a list of every type of synthesis material you can expect to find in the mod, and how to obtain them:
+## Mythril
+### Shard
+Bought from Keybrand Master for 50 Munny each
+### Stone
+Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated
+### Gem
+Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated
+### Crystal
+Dropped from Bulky Vendors
+## Brave
+### Shard
 N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Writhing
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Sinister
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Lucid
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Pulsing
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Blazing
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Frost
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Lightning
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Stormy
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Twilight
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Betwixt
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Hungry
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Soothing
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Wellspring
+### Shard
+N/A
+### Stone
+N/A
+### Gem
+N/A
+### Crystal
+N/A
+## Other
+There are some synthesis materials that don't have a shard, stone, or gem form, they are considered to be crystals.
+### Flourite
+N/A
+### Damascus
+N/A
+### Adamantine
+N/A
+### Electrum
+N/A
+### Evanescent Crystal
+N/A
+### Illusory Crystal
+N/A
+### Zenithite
+N/A
+### Zenithite+
+Only found as very rare loot in chests and as rewards (There are more than 7!)

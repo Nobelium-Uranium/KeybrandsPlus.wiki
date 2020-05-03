@@ -156,19 +156,19 @@ N/A
 ## Other
 There are some synthesis materials that don't have a shard, stone, or gem form, they are considered to be crystals.
 ### Flourite
-Guaranteed drop from prehardmode bosses up to pre-Wall of Flesh
+Guaranteed drop from prehardmode bosses up to pre-Wall of Flesh on first defeat only
 
 Bought from the Keybrand Master for 100 Munny each after Wall of Flesh is defeated
 ### Damascus
-Guaranteed drop from hardmode bosses from Wall of Flesh to pre-Plantera
+Guaranteed drop from hardmode bosses from Wall of Flesh to pre-Plantera on first defeat only
 
 Bought from the Keybrand Master for 250 Munny each after Plantera is defeated
 ### Adamantine
-Guaranteed drop from post-Plantera bosses from Plantera to the Lunar Events
+Guaranteed drop from post-Plantera bosses from Plantera to the Lunar Events on first defeat only
 
 Bought from the Keybrand Master for 400 Munny each after the celestial pillars are defeated
 ### Electrum
-Guaranteed drop from post-Moon Lord bosses from Moon Lord and bosses after it
+Guaranteed drop from post-Moon Lord bosses from Moon Lord and bosses after it on first defeat only
 
 Bought from the Keybrand Master for 750 Munny each after Moon Lord is defeated
 ### Evanescent Crystal

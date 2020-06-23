@@ -15,6 +15,9 @@ The most basic heartless, but their behavior seems complex. Heartless usually re
 **Soldier:**
 Emblem heartless of the lowest rank. Attacks can be interrupted, but retaliates with a powerful kick afterward. Nobody knows where the emblem heartless are being created, perhaps it's from the defeat of the Wall of Flesh? No, that can't be right...
 
+**Large Body:**
+An emblem heartless with a large gut. They can't be hit from the front, but they don't seem all that smart. When low on health, however, they will be enraged and try to crash into you. Counter this with a well-timed hit with a keybrand and you can knock it back into enemies!
+
 **Red Nocturne:**
 Emblem heartless with a knack for magic, this one majors in fire magic. They are themselves immune to magic, but physical attacks will work fine, not that they have much defense. Their magic can ignite you.
 
@@ -47,6 +50,28 @@ Incredibly rare heartless that carry equally valuable prizes. They're harmless, 
 ### Nobodies
 They will take reduced damage from weapons that aren't keybrands, much like the heartless.
 
-**None at the moment!**
+**Dusk:**
+Despite being low-ranked, they are nothing to scoff at, as their attacks can be unpredictable. They tend to slither about, making themselves harder to hit while preparing attacks of their own! You can, however hit them just as they attack to catch them off guard, and then they kinda... space out for a moment.
+
+**Creeper:**
+These guys are the lowest of the low ranks, they aren't too notable... except for the fact that they can transform themselves into weapons, watch out for cuts! Catching nearby Dusks off guard will also intimidate Creepers, use this to your advantage!
+
+**Assassin:**
+These nobodies spend most of their time in the ground, they're unable to be hit while they are. They'll attack with swipes and sweeps. If you can hit them just as they begin attacking, you'll be able to force them out of the ground! Just be careful of its self-destruct attack when its health is low!
+
+**Samurai:**
+A high-ranking nobody. They attack with both their swords and sheathes, allowing them to handle four weapons at once. They are very powerful and unlike in their games their attacks cannot be parried! Thankfully, they are quite slow.
+
+**Sniper:**
+Sharp-eyed nobodies that try to keep their distance. Their defense may be low but their attacks can hit hard when you least expect it, they may also occasionally charge a powerful split shot. If you can hit a sniper's shot when it's stationary, you can redirect it onto other foes.
+
+**Gambler:**
+These nobodies appear to dislike fighting, rather they like to play games. Hit their dice to commence a game for a chance to win prizes or succumb to a cursed fate.
+
+**Berserker:**
+A very high ranking nobody. Their attacks can be unpredictable as they are pulled by a cursed hammer. Be wary of its desperation attack!
+
+**Sorcerer:**
+A very high ranking nobody. They attack with ethereal cubes in specific patterns that inflict heavy damage. Learn their patterns, and construct a strategy to best them!
 ### Other
 **None at the moment!**

@@ -155,7 +155,7 @@ N/A
 N/A
 ## Other
 There are some synthesis materials that don't have a shard, stone, or gem form, they are considered to be crystals.
-### Flourite
+### Fluorite
 Guaranteed drop from prehardmode bosses up to pre-Wall of Flesh on first defeat only
 
 Bought from the Keybrand Master for 100 Munny each after Wall of Flesh is defeated

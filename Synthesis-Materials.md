@@ -1,7 +1,7 @@
 Synthesis materials are a vital part of making and upgrading keybrands, among other items.
 
 Table of Contents:
-* [Mythril](#mythril)
+* [Mythical](#mythical)
 * [Brave](#brave)
 * [Writhing](#writhing)
 * [Sinister](#sinister)
@@ -18,7 +18,7 @@ Table of Contents:
 * [Other](#other)
 
 Below is a list of every type of synthesis material you can expect to find in the mod, and how to obtain them:
-## Mythril
+## Mythical
 ### Shard
 Bought from Keybrand Master for 50 Munny each
 ### Stone

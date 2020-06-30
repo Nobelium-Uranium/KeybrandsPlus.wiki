@@ -171,10 +171,6 @@ Bought from the Keybrand Master for 400 Munny each after the celestial pillars a
 Guaranteed drop from post-Moon Lord bosses from Moon Lord and bosses after it on first defeat only
 
 Bought from the Keybrand Master for 750 Munny each after Moon Lord is defeated
-### Evanescent Crystal
-N/A
-### Illusory Crystal
-N/A
 ### Zenithite
 N/A
 ### Zenithite+

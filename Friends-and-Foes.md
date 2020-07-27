@@ -12,6 +12,12 @@ Although they can be damaged by anything, they will only take 1/10th of the usua
 **Shadow:**
 The most basic heartless, but their behavior seems complex. Heartless usually rely on instinct, but the heartless in Terraria seem much more... composed. I suggest you be careful with them.
 
+**Neoshadow:**
+A more dangerous variant of the ordinary Shadow. If you try to attack while they are in the ground, expect a counter attack to hit you hard! Stay calm and wait for them to rise back up, then you'll have a chance to attack.
+
+**Novashadow:**
+An emblem pureblood? What sort of monster would make this? As you can likely guess, these are much more dangerous than even the Neoshadow. They have a tendency to guard and counter your attacks, so make every hit count!
+
 **Soldier:**
 Emblem heartless of the lowest rank. Their attacks can be interrupted, but watch out as they will retaliate with a powerful kick. Nobody knows where the emblem heartless are being created, perhaps it's from the defeat of the Wall of Flesh? No, that can't be right...
 

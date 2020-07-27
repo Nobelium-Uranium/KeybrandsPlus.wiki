@@ -46,7 +46,7 @@ As high ranking emblem heartless, these guys don't mess around. They carry a shi
 If you see this thing... GET. THE HECK. OUT OF THERE. Listen. Pay close attention, now... If you run into a big red lanky heartless, do absolutely NOTHING to it. You do NOT want to get hit by its magic, as it will inflict a variety of debuffs, with a chance to instantly kill. They're also completely immune to magic (including the Chimera's Bite) and is highly resistant to physical attacks. If that wasn't bad enough, they'll TELEPORT to catch up to you! Thankfully, Eliminators are docile until you attack them, so if you leave them alone then they will do the same for you. Attempt this fight knowing that it may be your last.
 
 **Bulky Vendor:**
-Incredibly rare heartless that carry equally valuable prizes. They're harmless, but they won't think twice to avoid you as much as they can! They take minimal damage no matter what weapon you use against them, but the prizes they drop are dependent on how many times you can hit them while their health depletes on their own. Note that only hits from keybrands count for this.
+Incredibly rare heartless that carry equally valuable prizes. They're harmless, but they won't think twice to avoid you as much as they can! They take minimal damage no matter what weapon you use against them, but the prizes they drop are dependent on which biome you're in and how many times you can hit them while their health depletes on their own. Note that only hits from keybrands count for this.
 ### Nobodies
 They will take reduced damage from weapons that aren't keybrands, much like the heartless.
 

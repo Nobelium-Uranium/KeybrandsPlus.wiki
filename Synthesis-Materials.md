@@ -20,13 +20,13 @@ Table of Contents:
 Below is a list of every type of synthesis material you can expect to find in the mod, and how to obtain them:
 ## Mythical
 ### Shard
-Bought from Keybrand Master for 50 Munny each
+Bought from Keybrand Master for 50 Munny each, uncommon drop from treasure chests
 ### Stone
-Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated
+Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated, uncommon drop from treasure chests
 ### Gem
-Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated
+Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated, rare drop from treasure chests
 ### Crystal
-Dropped from Bulky Vendors
+Dropped from Bulky Vendors, very rare drop from treasure chests
 ## Brave
 ### Shard
 N/A

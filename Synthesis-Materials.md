@@ -171,6 +171,16 @@ Bought from the Keybrand Master for 400 Munny each after the celestial pillars a
 Guaranteed drop from post-Moon Lord bosses from Moon Lord and bosses after it on first defeat only
 
 Bought from the Keybrand Master for 750 Munny each after Moon Lord is defeated
+### Manifest Illusion
+Obtained by defeating certain post-Moon Lord Keybrands+ bosses for the first time
+
+If Manifest Illusions are no longer able to be obtained normally, the Keybrand Master will sell them for 2500 Munny each
+### Lost Illusion
+Obtained by defeating certain post-Moon Lord Keybrands+ bosses in Proud Mode for the first time
+
+You will also obtain a Manifest Illusion if the boss in question has never been fought normally
+
+If Lost Illusions are no longer able to be obtained normally, the Keybrand Master will sell them for 5000 Munny each
 ### Zenithite
 N/A
 ### Zenithite+

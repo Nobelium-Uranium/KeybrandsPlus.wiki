@@ -188,4 +188,6 @@ If Lost Illusions are no longer able to be obtained normally, the Keybrand Maste
 ### Zenithite
 Dropped rarely from enemies after Moon Lord is defeated, very rare drop from Treasure Chests
 ### Zenithite+
-Only found as very rare loot in chests (not Treasure Chests) and as rewards for doing various usually difficult challenges (There are more than 7!)
+Only found as very rare loot in chests (not Treasure Chests) and as rewards for doing various usually difficult challenges
+
+There are more than 7 Zenithite+, but they are **not renewable**

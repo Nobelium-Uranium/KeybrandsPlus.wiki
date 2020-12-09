@@ -37,7 +37,7 @@ Emblem heartless with a knack for magic, this one majors in thunder magic. They 
 Emblem heartless with a knack for magic, this one majors in curative magic. They will heal their most damaged allies in relation to their maximum life, but are a little slow at it, seeming to prefer standard targets rather than bosses. They themselves are completely immune to magic, but physical attacks will work fine, as they have no defenses to protect themselves.
 
 **Dark Wyvern:**
-As to not be confused with Terraria's own Wyvern, which is not actually a Wyvern, these are referred to Dark Wyverns instead. They will soar above the skies, swooping in to attack, and defending with their claws. They are resistant to most magic, but they are very susceptible to Aero and Gravity.
+As to not be confused with Terraria's own Wyvern, which is not actually a Wyvern, these are referred to Dark Wyverns instead. They will soar above the skies, swooping in to attack, and defending with their claws. They are resistant to most magic, but they are very susceptible to Aero magic.
 
 **Creeper Plant:**
 These heartless spit seeds at their foes, inflicting venomous poison and potentially even blindness. They aren't very notable, but they seem more common in the jungles of Terraria.

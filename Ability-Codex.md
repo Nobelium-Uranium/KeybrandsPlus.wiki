@@ -40,7 +40,7 @@ Increases MP recharge rate by 75%.
 When at or below 50% health, halves damage taken.
 
 **MP Hastega** (Starlight Level 3):
-Increases mana MP recharge rate by 50%.
+Increases MP recharge rate by 50%.
 
 ### Bleak Midnight
 **Dark Affinity:**

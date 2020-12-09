@@ -23,28 +23,28 @@ Restores mana by 1/3 of damage taken. (Min. 1MP)
 When reaching 20% or under health, creates a temporary barrier that blocks projectiles. If the projectile inflicts more damage than the keybrand you are currently using, it cannot be blocked. Certain projectiles are never blocked. Can take damage, and will break after taking too much damage. Dispelled when not using a keybrand with the Danger Bracer ability.
 
 **MP Haste/Hastera:**
-Increases mana regeneration by 10%/30%.
+Increases MP recharge rate by 10%/30%.
 
 **Critical MP Hastega/Hasteza:**
-Increases mana regeneration by 50%/75% when at or below 20% health.
+Increases MP recharge rate by 50%/75% when at or below 20% health.
 Takes priority over MP Haste/Hastera.
 
 ## Keybrand Exclusive Abilities
 Some abilities are exclusive to certain keybrands and are usually quite powerful.
 ### Chimera
 **MP Hasteza:**
-Increases mana regeneration by 75%.
+Increases MP recharge rate by 75%.
 
 ### Starlight
 **Damage Control+** (Starlight Level 2+):
 When at or below 50% health, halves damage taken.
 
 **MP Hastega** (Starlight Level 3):
-Increases mana regeneration by 50%.
+Increases mana MP recharge rate by 50%.
 
 ### Bleak Midnight
 **Dark Affinity:**
-Increases mana regeneration by 50% when life regeneration is negative, stacks with Critical MP Hasteza.
+Increases MP recharge rate by 50% when life regeneration is negative, stacks with Critical MP Hasteza.
 
 ### Moogle O' Glory
 **Munny Converter:**

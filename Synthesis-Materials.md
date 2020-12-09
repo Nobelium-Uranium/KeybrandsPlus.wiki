@@ -17,16 +17,18 @@ Table of Contents:
 * [Wellspring](#wellspring)
 * [Other](#other)
 
-Below is a list of every type of synthesis material you can expect to find in the mod, and how to obtain them:
+Below is a list of every type of synthesis material you can expect to find in the mod, and how to obtain them.
+
+Note that unless their rates are otherwise specified, all of the following materials can be obtained from the Treasure Chests you can find throughout the world.
 ## Mythical
 ### Shard
-Bought from Keybrand Master for 50 Munny each, uncommon drop from treasure chests
+Bought from Keybrand Master for 50 Munny each, uncommon drop from Treasure Chests
 ### Stone
-Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated, uncommon drop from treasure chests
+Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated, uncommon drop from Treasure Chests
 ### Gem
-Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated, rare drop from treasure chests
+Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated, rare drop from Treasure Chests
 ### Crystal
-Dropped from Bulky Vendors, very rare drop from treasure chests
+Dropped from Bulky Vendors, very rare drop from Treasure Chests
 ## Brave
 ### Shard
 N/A
@@ -155,6 +157,8 @@ N/A
 N/A
 ## Other
 There are some synthesis materials that don't have a shard, stone, or gem form, they are considered to be crystals.
+
+These can't be obtained from Treasure Chests.
 ### Fluorite
 Guaranteed drop from prehardmode bosses up to pre-Wall of Flesh on first defeat only
 

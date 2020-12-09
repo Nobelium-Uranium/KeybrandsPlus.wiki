@@ -17,7 +17,7 @@ When at or below 20% health, halves damage taken.
 Grants brief invincibility after healing.
 
 **MP Rage:**
-Restores mana by 1/3 of damage taken. (Min. 1MP)
+Restores MP by 1/3 of damage taken. (Min. 1MP)
 
 **Danger Bracer:**
 When reaching 20% or under health, creates a temporary barrier that blocks projectiles. If the projectile inflicts more damage than the keybrand you are currently using, it cannot be blocked. Certain projectiles are never blocked. Can take damage, and will break after taking too much damage. Dispelled when not using a keybrand with the Danger Bracer ability.

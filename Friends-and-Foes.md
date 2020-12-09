@@ -43,7 +43,7 @@ As to not be confused with Terraria's own Wyvern, which is not actually a Wyvern
 These heartless spit seeds at their foes, inflicting venomous poison and potentially even blindness. They aren't very notable, but they seem more common in the jungles of Terraria.
 
 **Minute Bomb:**
-Cowardly heartless that attack with headbutts. Ignites when low on health, but can be defused with a well timed blizzard attack. Highly resistant to physical and magic attacks, and can be ignited with fire.
+Cowardly heartless that attack with headbutts. It will ignite when low on health, but can be defused with Blizzard or Water magic. It's highly resistant to attacks that don't ignore defense, but it can be ignited with fire.
 
 **Defender:**
 As high ranking emblem heartless, these guys don't mess around. They carry a shield with a face that will repel all attacks from the front and can cast blizzard and fire magic. Very rarely, Defenders can become something even scarier...

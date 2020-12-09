@@ -25,16 +25,16 @@ Emblem heartless of the lowest rank. Their attacks can be interrupted, but watch
 An emblem heartless with a large gut. They can't be hit from the front, but they don't seem all that smart. When low on health, however, they will be enraged and try to crash into you. Counter this with a well-timed hit with a keybrand and you can knock it back into enemies!
 
 **Red Nocturne:**
-Emblem heartless with a knack for magic, this one majors in fire magic. They are themselves immune to magic, but physical attacks will work fine, not that they have much defense. Their magic can ignite you.
+Emblem heartless with a knack for magic, this one majors in fire magic. They are themselves immune to Fire magic, but physical attacks as well as Blizzard or Water magic will work fine, not that they have much defense. Their magic can ignite you.
 
 **Blue Rhapsody:**
-Emblem heartless with a knack for magic, this one majors in blizzard magic. They are themselves immune to magic, but physical attacks will work fine, not that they have much defense. Their magic can freeze you solid.
+Emblem heartless with a knack for magic, this one majors in blizzard magic. They are themselves immune to Blizzard magic, but physical attacks as well as Fire or Thunder magic will work fine, not that they have much defense. Their magic can freeze you solid.
 
 **Yellow Opera:**
-Emblem heartless with a knack for magic, this one majors in thunder magic. They are themselves immune to magic, but physical attacks will work fine, not that they have much defense. Their magic can leave you with a nasty shock.
+Emblem heartless with a knack for magic, this one majors in thunder magic. They are themselves immune to Thunder magic, but physical attacks as well as Aero magic will work fine, not that they have much defense. Their magic can leave you with a nasty shock.
 
 **Green Requiem:**
-Emblem heartless with a knack for magic, this one majors in curative magic. They will heal their most damaged allies in relation to their maximum life, but are a little slow at it, seeming to prefer standard targets rather than bosses. They themselves are immune to magic, but physical attacks will work fine, as they have no defenses to protect themselves.
+Emblem heartless with a knack for magic, this one majors in curative magic. They will heal their most damaged allies in relation to their maximum life, but are a little slow at it, seeming to prefer standard targets rather than bosses. They themselves are completely immune to magic, but physical attacks will work fine, as they have no defenses to protect themselves.
 
 **Dark Wyvern:**
 As to not be confused with Terraria's own Wyvern, which is not actually a Wyvern, these are referred to Dark Wyverns instead. They will soar above the skies, swooping in to attack, and defending with their claws. They are resistant to most magic, but they are very susceptible to Aero and Gravity.

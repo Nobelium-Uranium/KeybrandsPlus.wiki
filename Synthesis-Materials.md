@@ -158,7 +158,7 @@ N/A
 ## Other
 There are some synthesis materials that don't have a shard, stone, or gem form, they are considered to be crystals.
 
-These can't be obtained from Treasure Chests.
+Excluding Zenithite, these can't be obtained from Treasure Chests.
 ### Fluorite
 Guaranteed drop from prehardmode bosses up to pre-Wall of Flesh on first defeat only
 
@@ -186,6 +186,6 @@ You will also obtain a Manifest Illusion if the boss in question has never been 
 
 If Lost Illusions are no longer able to be obtained normally, the Keybrand Master will sell them for 5000 Munny each
 ### Zenithite
-N/A
+Dropped rarely from enemies after Moon Lord is defeated, very rare drop from Treasure Chests
 ### Zenithite+
 Only found as very rare loot in chests and as rewards (There are more than 7!)

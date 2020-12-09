@@ -19,7 +19,7 @@ Table of Contents:
 
 Below is a list of every type of synthesis material you can expect to find in the mod, and how to obtain them.
 
-Note that unless their rates are otherwise specified, all of the following materials can be obtained from the Treasure Chests you can find throughout the world.
+Note that, unless specified otherwise, all of the following materials can be obtained from the Treasure Chests you can find throughout the world.
 ## Mythical
 ### Shard
 Bought from Keybrand Master for 50 Munny each, uncommon drop from Treasure Chests

@@ -23,10 +23,12 @@ Note that you can only equip one Belt, Chain, and Ring at a time. Some types of 
 
 MP (or Magic Points) is a resource used for keybrands that utilize magical abilities.
 
-Magic attacks will consume MP, if you run out of MP, you will go into MP Charge.
+Most attacks and abilities will consume MP, but you can restore it with certain items like Ethers.
 
 ![](https://i.imgur.com/qGZjZeY.png)
 
-During MP Charge, you will be unable to use attacks and abilities that consume MP.
+If you run out of MP, the MP bar will turn red, signifying that MP Charge is active.
+
+During MP Charge, you will be unable to use attacks and abilities that consume MP, but direct melee attacks will inflict 25% more damage.
 
 Note: Cure and its upgrades will always consume **all remaining MP**, so take care that you do not trigger MP Charge needlessly!

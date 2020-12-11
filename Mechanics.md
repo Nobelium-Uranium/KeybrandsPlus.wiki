@@ -1,4 +1,21 @@
 **Keybrands+** adds several new mechanics to enhance gameplay.
+## Sub-Armor
+Sub-Armor refers to equipable accessories that enhance offensive or defensive stats, there are 7 kinds of Sub-Armor:
+
+**Belts**: Increases defense, plain and simple.
+
+**Chains**: Increases elemental resistances, reducing the damage taken from certain sources.
+
+**Rings**: Increases damage with keybrands, boosting physical or magic damage depending on the type.
+
+**Ribbons**: Counts as a Belt and a Chain. Increases defense by a percentage and also greatly increases elemental resistances.
+
+**Bands**: Counts as a Belt and a Ring. Increases defense and also greatly increases physical damage with keybrands.
+
+**Amulets**: Counts as a Chain and a Ring. Increases elemental resistances and also greatly increases magic damage with keybrands.
+
+**Regalia**: Counts as a Belt, Chain, and Ring. Greatly increases defense, elemental resistances, and damage with keybrands.
+
 ## MP
 ![](https://i.imgur.com/59secnx.png)
 

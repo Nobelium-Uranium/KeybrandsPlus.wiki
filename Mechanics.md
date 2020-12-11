@@ -1,8 +1,6 @@
 **Keybrands+** adds several new mechanics to enhance gameplay.
 ## Sub-Armor
-Sub-Armor refers to equipable accessories that enhance offensive or defensive stats, there are 7 kinds of Sub-Armor.
-
-Note that you can only equip one Belt, Chain, and Ring at a time. Some types of Sub-Armor encompass multiple roles.
+Sub-Armor refers to equipable accessories that enhance offensive or defensive stats, there are 7 kinds of Sub-Armor. Note that you can only equip one Belt, Chain, and Ring at a time. Some types of Sub-Armor encompass multiple roles.
 
 **Belts**: Increases defense, plain and simple.
 
@@ -21,14 +19,8 @@ Note that you can only equip one Belt, Chain, and Ring at a time. Some types of 
 ## MP
 ![](https://i.imgur.com/59secnx.png)
 
-MP (or Magic Points) is a resource used for keybrands that utilize magical abilities.
-
-Most attacks and abilities will consume MP, but you can restore it with certain items like Ethers.
+MP (or Magic Points) is a resource used for keybrands that utilize magical abilities. Most attacks and abilities will consume MP, but you can restore it with certain items like Ethers.
 
 ![](https://i.imgur.com/qGZjZeY.png)
 
-If you run out of MP, the MP bar will turn red, signifying that MP Charge is active.
-
-During MP Charge, you will be unable to use attacks and abilities that consume MP, but direct melee attacks will inflict 25% more damage.
-
-Note: Cure and its upgrades will always consume **all remaining MP**, so take care that you do not trigger MP Charge needlessly!
+If you run out of MP, the MP bar will turn red, signifying that MP Charge is active. During MP Charge, you will be unable to use attacks and abilities that consume MP, but direct melee attacks will inflict 25% more damage. Note: Cure and its upgrades will always consume **all remaining MP**, so take care that you do not trigger MP Charge needlessly!

@@ -19,7 +19,7 @@ Sub-Armor refers to equipable accessories that enhance offensive or defensive st
 ## MP
 ![](https://i.imgur.com/59secnx.png)
 
-MP (or Magic Points) is a resource used for keybrands that utilize magical abilities. Most attacks and abilities will consume MP, but you can restore it with certain items like Ethers.
+MP (or Magic Points) is a resource used exclusively for keybrands. Most attacks and abilities will consume MP, but you can restore it with certain items like Ethers.
 
 ![](https://i.imgur.com/qGZjZeY.png)
 

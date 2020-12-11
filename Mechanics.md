@@ -21,9 +21,9 @@ Sub-Armor refers to equipable accessories that enhance offensive or defensive st
 
 MP (or Magic Points) is a resource used for keybrands that utilize magical abilities.
 
-![](https://i.imgur.com/qGZjZeY.png)
-
 Magic attacks will consume MP, if you run out of MP, you will go into MP Charge.
+
+![](https://i.imgur.com/qGZjZeY.png)
 
 During MP Charge, you will be unable to use attacks and abilities that consume MP.
 

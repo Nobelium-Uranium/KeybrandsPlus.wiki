@@ -10,4 +10,4 @@ Magic attacks will consume MP, if you run out of MP, you will go into MP Charge.
 
 During MP Charge, you will be unable to use attacks and abilities that consume MP.
 
-Note: Cure and its upgrades will always consume **ALL MP**, so take care that you do not trigger MP Charge needlessly!
+Note: Cure and its upgrades will always consume **all remaining MP**, so take care that you do not trigger MP Charge needlessly!

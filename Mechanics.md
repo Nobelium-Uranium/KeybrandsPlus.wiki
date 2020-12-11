@@ -23,6 +23,6 @@ MP (or Magic Points) is a resource used exclusively for keybrands. Most attacks 
 
 ![](https://i.imgur.com/qGZjZeY.png)
 
-If you run out of MP, the MP bar will turn red, signifying that MP Charge is active. During MP Charge, you will be unable to use attacks and abilities that consume MP, but direct melee attacks will inflict 25% more damage.
+If you run out of MP, the MP bar will turn red, signifying that MP Charge is active. During MP Charge, you will be unable to use attacks and abilities that consume MP, but direct melee attacks will inflict up to 30% more damage depending on the keybrand.
 
 Note: Cure and its upgrades will always consume **all remaining MP**, so take care that you do not trigger MP Charge needlessly!

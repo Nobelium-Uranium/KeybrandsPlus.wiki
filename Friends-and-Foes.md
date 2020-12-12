@@ -27,19 +27,19 @@ An emblem heartless with a large gut. They can't be hit from the front, but they
 **Red Nocturne:**
 Emblem heartless with a knack for magic, this one majors in fire magic. They are themselves immune to Fire magic, but physical attacks as well as Blizzard or Water magic will work fine, not that they have much defense. Their magic can ignite you.
 
-**Ruby Jazz:**
+**Ruby Ballade:**
 A stronger variant of the Red Nocturne that is able to use grand Fire magic. They are themselves completely immune to Fire magic, but Blizzard or Water magic will work fine, though they have high physical defense. Their magic can ignite you.
 
 **Blue Rhapsody:**
 Emblem heartless with a knack for magic, this one majors in blizzard magic. They are themselves immune to Blizzard magic, but physical attacks as well as Fire or Thunder magic will work fine, not that they have much defense. Their magic can freeze you solid.
 
-**Sapphire Metal:**
+**Sapphire Elegy:**
 A stronger variant of the Blue Rhapsody that is able to use grand Blizzard magic. They are themselves completely immune to Blizzard magic, but Fire or Thunder magic will work fine, though they have high physical defense. Their magic can freeze you solid.
 
 **Yellow Opera:**
 Emblem heartless with a knack for magic, this one majors in thunder magic. They are themselves immune to Thunder magic, but physical attacks as well as Aero magic will work fine, not that they have much defense. Their magic can leave you with a nasty shock.
 
-**Amber Beat:**
+**Amber Waltz:**
 A stronger variant of the Yellow Opera that is able to use grand Thunder magic. They are themselves completely immune to Thunder magic, but Aero magic will work fine, though they have physical high defense. Their magic can leave you with a nasty shock.
 
 **Green Requiem:**

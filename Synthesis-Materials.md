@@ -42,9 +42,9 @@ Bulky Vendor (??%), Treasure Chests (5%)
 ## Brave
 **Currently Unobtainable**
 ### Shard
-N/A
+Jungle Bat (3%), Snatcher (6%)
 ### Stone
-N/A
+Snatcher (3%)
 ### Gem
 N/A
 ### Crystal
@@ -53,13 +53,13 @@ N/A
 ## Writhing
 **Currently Unobtainable**
 ### Shard
-Eater of Souls/Crimera/Face Monster (6%), Devourer/Blood Crawler (12%)
+Eater of Souls/Crimera/Face Monster (3%), Devourer/Blood Crawler (6%)
 ### Stone
-Devourer/Blood Crawler (6%), Corruptor/World Feeder/Herpling (10%)
+Devourer/Blood Crawler (3%), Corruptor/World Feeder/Herpling (6%)
 ### Gem
-Corruptor/World Feeder/Herpling (6%)
+Corruptor/World Feeder/Herpling (3%)
 ### Crystal
-Corrupt Mimic/Crimson Mimic (24%), Cursed Hammer/Crimson Axe (12%), Clinger/Ichor Sticker/Vile Ghoul/Tainted Ghoul/Desert Spirit (6%)
+Corrupt Mimic/Crimson Mimic (18%), Cursed Hammer/Crimson Axe (6%), Clinger/Ichor Sticker/Vile Ghoul/Tainted Ghoul/Desert Spirit (3%)
 
 ## Sinister
 **Currently Unobtainable**
@@ -108,11 +108,11 @@ N/A
 ## Frost
 **Currently Unobtainable**
 ### Shard
-Ice Slime/Eskimo Zombie (3%)
+Ice Slime/Eskimo Zombie (3%), Ice Elemental (12%)
 ### Stone
-Ice Elemental (10%)
+Ice Elemental (6%)
 ### Gem
-Ice Elemental (6%), Ice Golem (50%)
+Ice Elemental (3%), Ice Golem (50%)
 ### Crystal
 Ice Golem (20%)
 
@@ -132,11 +132,11 @@ N/A
 ### Shard
 Harpy (6%)
 ### Stone
-Harpy (3%), Wyvern (12%)
+Harpy (3%), Wyvern (6%)
 ### Gem
-Wyvern (24%)
+Wyvern (18%)
 ### Crystal
-Wyvern (6%)
+Wyvern (10%)
 
 ## Twilight
 **Currently Unobtainable**

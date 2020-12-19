@@ -29,6 +29,7 @@ Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated, 
 Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated, Treasure Chests (10%)
 ### Crystal
 Bulky Vendor (??%), Treasure Chests (5%)
+
 ## Brave
 ### Shard
 N/A
@@ -38,6 +39,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Writhing
 ### Shard
 N/A
@@ -47,6 +49,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Sinister
 ### Shard
 N/A
@@ -56,6 +59,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Lucid
 ### Shard
 N/A
@@ -65,6 +69,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Pulsing
 ### Shard
 N/A
@@ -74,6 +79,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Blazing
 ### Shard
 N/A
@@ -83,6 +89,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Frost
 ### Shard
 N/A
@@ -92,6 +99,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Lightning
 ### Shard
 N/A
@@ -101,6 +109,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Stormy
 ### Shard
 N/A
@@ -110,6 +119,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Twilight
 ### Shard
 N/A
@@ -119,6 +129,7 @@ N/A
 N/A
 ### Crystal
 Sorcerer (100%)
+
 ## Betwixt
 ### Shard
 N/A
@@ -128,6 +139,7 @@ N/A
 N/A
 ### Crystal
 Berserker (100%)
+
 ## Hungry
 ### Shard
 N/A
@@ -137,6 +149,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Soothing
 ### Shard
 N/A
@@ -146,6 +159,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Wellspring
 ### Shard
 N/A
@@ -155,6 +169,7 @@ N/A
 N/A
 ### Crystal
 N/A
+
 ## Other
 There are some synthesis materials that don't have a shard, stone, or gem form, they are considered to be crystals.
 

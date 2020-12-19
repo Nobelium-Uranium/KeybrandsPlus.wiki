@@ -25,20 +25,17 @@ Below is a list of every type of synthesis material you can expect to find in th
 
 Note that, unless specified otherwise, all of the following materials can be obtained from the Treasure Chests you can find throughout the world.
 ## Mythical
-### Shard
 **Currently Unobtainable**
+### Shard
 
 Bought from Keybrand Master for 50 Munny each, Treasure Chests (30%)
 ### Stone
-**Currently Unobtainable**
 
 Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated, Treasure Chests (25%)
 ### Gem
-**Currently Unobtainable**
 
 Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated, Treasure Chests (10%)
 ### Crystal
-**Currently Unobtainable**
 
 Bulky Vendor (??%), Treasure Chests (5%)
 

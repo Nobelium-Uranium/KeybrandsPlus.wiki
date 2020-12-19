@@ -2,6 +2,8 @@ Synthesis materials are a vital part of making and upgrading keybrands, among ot
 
 **This list is unfinished!**
 
+Note that an enemy will only ever drop one type of synthesis material. The exceptions to this are materials listed in Other.
+
 Table of Contents:
 * [Mythical](#mythical)
 * [Brave](#brave)
@@ -54,9 +56,9 @@ N/A
 ## Writhing
 **Currently Unobtainable**
 ### Shard
-N/A
+Eater of Souls (6%), Devourer (12%)
 ### Stone
-N/A
+Devourer (6%)
 ### Gem
 N/A
 ### Crystal
@@ -109,7 +111,7 @@ N/A
 ## Frost
 **Currently Unobtainable**
 ### Shard
-Ice Slime (3%), Eskimo Zombie (3%)
+Ice Slime/Eskimo Zombie (3%)
 ### Stone
 Ice Elemental (10%)
 ### Gem

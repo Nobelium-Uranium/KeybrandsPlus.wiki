@@ -186,7 +186,7 @@ You will also obtain a Manifest Illusion if the boss in question has never been 
 
 If Lost Illusions are no longer able to be obtained normally, the Keybrand Master will sell them for 5000 Munny each
 ### Zenithite
-All enemies post-ML (5%), Treasure Chests (1%)
+All enemies post-ML (5%), Treasure Chests (1% pre-ML, 25% post-ML)
 ### Zenithite+
 Only found as very rare loot in chests (not Treasure Chests) and as rewards for doing various usually difficult challenges
 

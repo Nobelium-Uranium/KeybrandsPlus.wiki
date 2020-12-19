@@ -22,13 +22,13 @@ Below is a list of every type of synthesis material you can expect to find in th
 Note that, unless specified otherwise, all of the following materials can be obtained from the Treasure Chests you can find throughout the world.
 ## Mythical
 ### Shard
-Bought from Keybrand Master for 50 Munny each, uncommon drop from Treasure Chests
+Bought from Keybrand Master for 50 Munny each, Treasure Chests (30%)
 ### Stone
-Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated, uncommon drop from Treasure Chests
+Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated, Treasure Chests (25%)
 ### Gem
-Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated, rare drop from Treasure Chests
+Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated, Treasure Chests (10%)
 ### Crystal
-Dropped from Bulky Vendors, very rare drop from Treasure Chests
+Bulky Vendors (??%), Treasure Chests (5%)
 ## Brave
 ### Shard
 N/A
@@ -186,7 +186,7 @@ You will also obtain a Manifest Illusion if the boss in question has never been 
 
 If Lost Illusions are no longer able to be obtained normally, the Keybrand Master will sell them for 5000 Munny each
 ### Zenithite
-Dropped rarely from enemies after Moon Lord is defeated, very rare drop from Treasure Chests
+All enemies post-ML (5%), Treasure Chests (1%)
 ### Zenithite+
 Only found as very rare loot in chests (not Treasure Chests) and as rewards for doing various usually difficult challenges
 

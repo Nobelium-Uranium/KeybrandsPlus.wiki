@@ -50,6 +50,7 @@ N/A
 N/A
 
 ## Writhing
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -60,6 +61,7 @@ N/A
 N/A
 
 ## Sinister
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -70,6 +72,7 @@ N/A
 N/A
 
 ## Lucid
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -80,6 +83,7 @@ N/A
 N/A
 
 ## Pulsing
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -90,6 +94,7 @@ N/A
 N/A
 
 ## Blazing
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -100,6 +105,7 @@ N/A
 N/A
 
 ## Frost
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -110,6 +116,7 @@ N/A
 N/A
 
 ## Lightning
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -120,6 +127,7 @@ N/A
 N/A
 
 ## Stormy
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -130,16 +138,18 @@ N/A
 N/A
 
 ## Twilight
+**Currently Unobtainable**
 ### Shard
-Dusk (12%)
+N/A
 ### Stone
-Dusk (6%), Gambler (18%)
+N/A
 ### Gem
-Gambler (12%), Assassin (10%)
+N/A
 ### Crystal
-Sorcerer (80%)
+N/A
 
 ## Betwixt
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -147,9 +157,10 @@ N/A
 ### Gem
 N/A
 ### Crystal
-Berserker (100%)
+N/A
 
 ## Hungry
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -160,6 +171,7 @@ N/A
 N/A
 
 ## Soothing
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -170,6 +182,7 @@ N/A
 N/A
 
 ## Wellspring
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone

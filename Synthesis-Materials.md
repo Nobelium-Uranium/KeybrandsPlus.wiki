@@ -56,13 +56,13 @@ N/A
 ## Writhing
 **Currently Unobtainable**
 ### Shard
-Eater of Souls (6%), Devourer (12%)
+Eater of Souls/Crimera/Face Monster (6%), Devourer/Blood Crawler (12%)
 ### Stone
-Devourer (6%)
+Devourer/Blood Crawler (6%), Corruptor/World Feeder/Herpling (10%)
 ### Gem
-N/A
+Corruptor/World Feeder/Herpling (6%)
 ### Crystal
-N/A
+Corrupt Mimic/Crimson Mimic (24%), Cursed Hammer/Crimson Axe (12%), Clinger/Ichor Sticker/Vile Ghoul/Tainted Ghoul/Desert Spirit (6%)
 
 ## Sinister
 **Currently Unobtainable**

@@ -22,15 +22,24 @@ Below is a list of every type of synthesis material you can expect to find in th
 Note that, unless specified otherwise, all of the following materials can be obtained from the Treasure Chests you can find throughout the world.
 ## Mythical
 ### Shard
+**Currently Unobtainable**
+
 Bought from Keybrand Master for 50 Munny each, Treasure Chests (30%)
 ### Stone
+**Currently Unobtainable**
+
 Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated, Treasure Chests (25%)
 ### Gem
+**Currently Unobtainable**
+
 Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated, Treasure Chests (10%)
 ### Crystal
+**Currently Unobtainable**
+
 Bulky Vendor (??%), Treasure Chests (5%)
 
 ## Brave
+**Currently Unobtainable**
 ### Shard
 N/A
 ### Stone
@@ -175,32 +184,46 @@ There are some synthesis materials that don't have a shard, stone, or gem form, 
 
 Excluding Zenithite, these can't be obtained from Treasure Chests.
 ### Fluorite
+**Currently Unobtainable**
+
 Guaranteed drop from prehardmode bosses up to pre-Wall of Flesh on first defeat only
 
 Bought from the Keybrand Master for 100 Munny each after Wall of Flesh is defeated
 ### Damascus
+**Currently Unobtainable**
+
 Guaranteed drop from hardmode bosses from Wall of Flesh to pre-Plantera on first defeat only
 
 Bought from the Keybrand Master for 250 Munny each after Plantera is defeated
 ### Adamantine
+**Currently Unobtainable**
+
 Guaranteed drop from post-Plantera bosses from Plantera to the Lunar Events on first defeat only
 
 Bought from the Keybrand Master for 400 Munny each after the celestial pillars are defeated
 ### Electrum
+**Currently Unobtainable**
+
 Guaranteed drop from post-Moon Lord bosses from Moon Lord and bosses after it on first defeat only
 
 Bought from the Keybrand Master for 750 Munny each after Moon Lord is defeated
 ### Manifest Illusion
+**Currently Unobtainable**
+
 Obtained by defeating certain post-Moon Lord Keybrands+ bosses for the first time
 
 If Manifest Illusions are no longer able to be obtained normally, the Keybrand Master will sell them for 2500 Munny each
 ### Lost Illusion
+**Currently Unobtainable**
+
 Obtained by defeating certain post-Moon Lord Keybrands+ bosses in Proud Mode for the first time
 
 You will also obtain a Manifest Illusion if the boss in question has never been fought normally
 
 If Lost Illusions are no longer able to be obtained normally, the Keybrand Master will sell them for 5000 Munny each
 ### Zenithite
+**Currently Unobtainable**
+
 All enemies post-ML (5%), Treasure Chests (1% pre-ML, 10% post-ML)
 ### Zenithite+
 Only found as very rare loot in chests (not Treasure Chests) and as rewards for doing various usually difficult challenges

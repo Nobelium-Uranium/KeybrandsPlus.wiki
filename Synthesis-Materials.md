@@ -28,7 +28,7 @@ Bought from Keybrand Master for 150 Munny each after Wall of Flesh is defeated, 
 ### Gem
 Bought from Moogle Merchant for 300 Munny each after Wall of Flesh is defeated, Treasure Chests (10%)
 ### Crystal
-Bulky Vendors (??%), Treasure Chests (5%)
+Bulky Vendor (??%), Treasure Chests (5%)
 ## Brave
 ### Shard
 N/A
@@ -118,7 +118,7 @@ N/A
 ### Gem
 N/A
 ### Crystal
-N/A
+Sorcerer (100%)
 ## Betwixt
 ### Shard
 N/A
@@ -127,7 +127,7 @@ N/A
 ### Gem
 N/A
 ### Crystal
-N/A
+Berserker (100%)
 ## Hungry
 ### Shard
 N/A

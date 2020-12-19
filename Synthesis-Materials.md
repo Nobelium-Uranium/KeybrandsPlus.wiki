@@ -44,11 +44,11 @@ Bulky Vendor (??%), Treasure Chests (5%)
 ### Shard
 Jungle Bat (3%), Snatcher (6%)
 ### Stone
-Snatcher (3%)
+Snatcher/Arapaima (3%)
 ### Gem
-N/A
+Derpling/Giant Flying Fox/Arapaima (3%)
 ### Crystal
-N/A
+Giant Tortoise (3%), Angry Trapper (6%)
 
 ## Writhing
 **Currently Unobtainable**
@@ -75,13 +75,13 @@ N/A
 ## Lucid
 **Currently Unobtainable**
 ### Shard
-N/A
+Angry Bones (3%), Dark Caster/Cursed Skull (6%)
 ### Stone
-N/A
+Dark Caster/Cursed Skull (3%), Dungeon Slime (24%)
 ### Gem
-N/A
+Blue/Rusty/Hell Armored Bones (6%), Necromancer/Ragged Caster/Diabolist/Giant Cursed Skull (12%)
 ### Crystal
-N/A
+Bone Lee (12%)
 
 ## Pulsing
 **Currently Unobtainable**
@@ -92,7 +92,7 @@ N/A
 ### Gem
 N/A
 ### Crystal
-N/A
+Dungeon Guardian (100%), Skeleton Commando/Skeleton Sniper/Tactical Skeleton (12%)
 
 ## Blazing
 **Currently Unobtainable**

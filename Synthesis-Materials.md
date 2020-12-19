@@ -1,5 +1,7 @@
 Synthesis materials are a vital part of making and upgrading keybrands, among other items.
 
+**This list is unfinished!**
+
 Table of Contents:
 * [Mythical](#mythical)
 * [Brave](#brave)
@@ -107,13 +109,13 @@ N/A
 ## Frost
 **Currently Unobtainable**
 ### Shard
-N/A
+Ice Slime (3%), Eskimo Zombie (3%)
 ### Stone
-N/A
+Ice Elemental (10%)
 ### Gem
-N/A
+Ice Elemental (6%), Ice Golem (50%)
 ### Crystal
-N/A
+Ice Golem (20%)
 
 ## Lightning
 **Currently Unobtainable**
@@ -122,20 +124,20 @@ N/A
 ### Stone
 N/A
 ### Gem
-N/A
+Martian Probe (50%)
 ### Crystal
 N/A
 
 ## Stormy
 **Currently Unobtainable**
 ### Shard
-N/A
+Harpy (6%)
 ### Stone
-N/A
+Harpy (3%), Wyvern (12%)
 ### Gem
-N/A
+Wyvern (24%)
 ### Crystal
-N/A
+Wyvern (6%)
 
 ## Twilight
 **Currently Unobtainable**

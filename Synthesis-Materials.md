@@ -122,13 +122,13 @@ N/A
 
 ## Twilight
 ### Shard
-N/A
+Dusk (12%)
 ### Stone
-N/A
+Dusk (6%), Gambler (18%)
 ### Gem
-N/A
+Gambler (12%), Assassin (10%)
 ### Crystal
-Sorcerer (100%)
+Sorcerer (80%)
 
 ## Betwixt
 ### Shard

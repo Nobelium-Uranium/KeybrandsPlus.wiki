@@ -7,7 +7,7 @@ These abilities can be found on any keybrand.
 **Vital Blow:**
 Inflicts double damage against enemies at full health.
 
-**Alive and Kicking:**
+**Alive 'n' Kicking:**
 Inflicts 50% more damage as long as you are at full health.
 
 **Defender:**

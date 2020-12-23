@@ -44,7 +44,7 @@ Increases MP recharge rate by 50%.
 
 ### Bleak Midnight
 **Dark Affinity:**
-Increases MP recharge rate by 50% when life regeneration is negative, stacks with Critical MP Hasteza.
+Increases MP recharge rate by 50% when life regeneration is negative, stacks with Critical MP Hasteza, affected by your Alignment.
 
 ### Moogle O' Glory
 **Munny Converter:**

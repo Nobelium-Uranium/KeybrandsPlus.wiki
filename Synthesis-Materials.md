@@ -224,7 +224,7 @@ Bought from the Keybrand Master for 750 Munny each after Moon Lord is defeated
 ### Manifest Illusion
 **Currently Unobtainable**
 
-Obtained by defeating certain post-Moon Lord Keybrands+ bosses for the first time
+Obtained by defeating certain post-Moon Lord Keybrands+ bosses in Expert Mode or higher for the first time
 
 If Manifest Illusions are no longer able to be obtained normally, the Keybrand Master will sell them for 2500 Munny each
 ### Lost Illusion

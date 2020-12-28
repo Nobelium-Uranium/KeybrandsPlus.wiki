@@ -12,7 +12,7 @@ Table of Contents:
 * [Lucid](#lucid)
 * [Pulsing](#pulsing)
 * [Blazing](#blazing)
-* [Frost](#frost)
+* [Frigid](#frigid)
 * [Lightning](#lightning)
 * [Twilight](#twilight)
 * [Betwixt](#betwixt)
@@ -105,7 +105,7 @@ N/A
 ### Crystal
 N/A
 
-## Frost
+## Frigid
 **Currently Unobtainable**
 ### Shard
 Ice Slime/Eskimo Zombie (3%), Ice Elemental (12%)

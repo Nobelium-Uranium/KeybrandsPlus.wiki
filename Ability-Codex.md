@@ -5,7 +5,7 @@ Below is a list of all the possible abilities that keybrands can have:
 These abilities can be found on any keybrand.
 
 **Vital Blow:**
-Inflicts double damage against enemies at full health.
+Inflicts double damage against enemies at full health. This does not affect projectiles.
 
 **Alive 'n' Kicking:**
 Inflicts 50% more damage as long as you are at full health.

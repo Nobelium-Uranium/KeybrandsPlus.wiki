@@ -8,7 +8,7 @@ These abilities can be found on any keybrand.
 Direct melee hits inflict double damage against enemies at full health.
 
 **Alive 'n' Kicking:**
-Inflicts 50% more damage as long as you have at least 75% health. Inflicts 25% **less** damage when you are at 50% health or lower.
+Inflicts 50% more damage as long as you have at least 75% health. Inflicts 50% **less** damage when you are at half health or lower.
 
 **Defender:**
 When at or below 20% health, raises defense by 4.

@@ -13,7 +13,7 @@ Table of Contents:
 * [Pulsing](#pulsing)
 * [Blazing](#blazing)
 * [Frigid](#frigid)
-* [Lightning](#lightning)
+* [Surge](#surge)
 * [Twilight](#twilight)
 * [Betwixt](#betwixt)
 * [Hungry](#hungry)
@@ -116,7 +116,7 @@ Ice Elemental (3%), Ice Golem (50%)
 ### Crystal
 Ice Golem (20%)
 
-## Lightning
+## Surge
 **Currently Unobtainable**
 ### Shard
 N/A

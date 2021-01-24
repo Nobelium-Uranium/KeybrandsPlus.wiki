@@ -238,7 +238,7 @@ If Lost Illusions are no longer able to be obtained normally, the Keybrand Maste
 ### Zenithite
 **Currently Unobtainable**
 
-All enemies post-ML (<1% pre-Plantera, 1% post-Plantera, 5% post-ML), Treasure Chests (1% pre-ML, 10% post-ML)
+All enemies post-ML (<1% hardmode, 1% post-Plantera, 5% post-ML), Treasure Chests (1% pre-ML, 10% post-ML)
 ### Zenithite+
 Only found as very rare loot in chests (not Treasure Chests) and as rewards for doing various usually difficult challenges
 

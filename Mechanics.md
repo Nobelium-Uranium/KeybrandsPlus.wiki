@@ -29,4 +29,6 @@ You start with 50MP, but you can increase it by 25 using items that drop from ce
 
 If you run out of MP, the MP bar will turn red, signifying that MP Charge is active. During MP Charge, you will be unable to use attacks and abilities that consume MP.
 
+By default, MP Charge lasts for 30 seconds, no matter how much max MP you have, but you can reduce the time needed to recharge with certain attached abilities. You can also use Ethers to reduce the **current** MP Charge duration, and Turbo-Ethers immediately recharge the MP gauge.
+
 Note: Cure and its upgrades will always consume **all remaining MP**, so take care that you do not trigger MP Charge needlessly!

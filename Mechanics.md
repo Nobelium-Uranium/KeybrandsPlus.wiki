@@ -21,7 +21,9 @@ Sub-Armor refers to equipable accessories that enhance offensive or defensive st
 
 MP (or Magic Points) is a resource used exclusively for keybrands, most attacks and abilities will consume MP.
 
-Unlike mana, MP does not naturally regenerate, but you can restore it by picking up MP orbs or using certain items like Ethers.
+Unlike mana, MP does not naturally regenerate, but you can restore it by picking up MP orbs or using Ethers.
+
+You start with 50MP, but you can increase it by 25 using items that drop from certain bosses. Keep in mind that each of these items can only be used once per player. **This is currently not possible, so until it is possible, you will start with 100MP instead**
 
 ![](https://i.imgur.com/qGZjZeY.png)
 

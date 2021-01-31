@@ -26,7 +26,6 @@ Unlike mana, MP does not naturally regenerate, but you can restore it by picking
 You start with 50MP, but you can increase it by 25 up to a maximum of 200MP using items that drop from certain bosses. Keep in mind that each of these items can only be used once per player.
 
 **It is currently impossible to increase your max MP in the current version of Keybrands+.**
-
 **Until it is possible, you will start with 100MP instead.**
 
 ![](https://i.imgur.com/qGZjZeY.png)

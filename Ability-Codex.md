@@ -32,14 +32,14 @@ When reaching 20% or under health, creates a temporary barrier that blocks proje
 Increases MP recharge rate by 10%/30%.
 
 **Critical MP Hastega/Hasteza:**
-Increases MP recharge rate by 50%/75% when at or below 20% health.
+Increases MP recharge rate by 50%/70% when at or below 20% health.
 Takes priority over MP Haste/Hastera.
 
 ## Keybrand Exclusive Abilities
 Some abilities are exclusive to certain keybrands and are usually quite powerful.
 ### Chimera
 **MP Hasteza:**
-Increases MP recharge rate by 75%.
+Increases MP recharge rate by 70%.
 
 ### Starlight
 **Damage Control+** (Starlight Level 2+):

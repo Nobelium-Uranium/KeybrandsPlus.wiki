@@ -1,5 +1,7 @@
 Synthesis materials are a vital part of making and upgrading keybrands, among other items.
 
+This is not the place to look for [other crafting materials](https://github.com/Nobelium-Uranium/KeybrandsPlus/wiki/Materials).
+
 **This list is unfinished!**
 
 Note that an enemy will only ever drop one type of synthesis material. The exceptions to this are materials listed in Other.

@@ -4,6 +4,8 @@ Synthesis materials are a vital part of making and upgrading keybrands, among ot
 
 Note that an enemy will only ever drop one type of synthesis material. The exceptions to this are materials listed in Other.
 
+As Treasure Chests are currently unimplemented, you won't be able to obtain any materials from them.
+
 Table of Contents:
 * [Mythical](#mythical)
 * [Brave](#brave)

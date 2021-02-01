@@ -23,10 +23,7 @@ MP (or Magic Points) is a resource used exclusively for keybrands, most attacks 
 
 Unlike mana, MP does not naturally regenerate, but you can restore it by picking up MP orbs or using Ethers.
 
-You start with 50MP, but you can increase it by 25 up to a maximum of 200MP using items that drop from certain bosses. Keep in mind that each of these items can only be used once per player.
-
-**It is currently impossible to increase your max MP in the current version of Keybrands+.**
-**Until it is possible, you will start with 100MP instead.**
+You start with 100MP, but you can increase it by 50 up to a maximum of 400MP using items that drop from certain bosses. Keep in mind that each of these items can only be used once per player.
 
 ![](https://i.imgur.com/qGZjZeY.png)
 

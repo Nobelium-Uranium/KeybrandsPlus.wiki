@@ -19,7 +19,7 @@ Sub-Armor refers to equipable accessories that enhance offensive or defensive st
 ## MP
 ![](https://i.imgur.com/59secnx.png)
 
-MP (or Magic Points) is a resource used exclusively for keybrands, most attacks and abilities will consume MP.
+MP (or Magic Points) is a resource used exclusively for keybrands, most attacks and abilities will consume MP. Note that Cure and its upgrades will always consume all of your remaining MP.
 
 Unlike mana, MP does not naturally regenerate, but you can restore it by picking up MP orbs or using Ethers.
 
@@ -31,4 +31,4 @@ If you run out of MP, the MP bar will turn red, signifying that MP Charge is act
 
 By default, MP Charge lasts for 30 seconds, no matter how much max MP you have, but you can reduce the time needed to recharge with certain attached abilities. You can also use Ethers to reduce the **current** MP Charge duration, and Turbo-Ethers immediately recharge the MP gauge.
 
-Note: Cure and its upgrades will always consume **all remaining MP**, so take care that you do not trigger MP Charge needlessly!
+Note that abilities that increase recharge speed will only take effect if the ability was active at the time you ran out of MP. This is for balancing reasons.

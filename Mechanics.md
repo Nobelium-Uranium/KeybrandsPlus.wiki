@@ -2,7 +2,7 @@
 ## Sub-Armor
 Sub-Armor refers to equipable accessories that enhance offensive or defensive stats, there are 7 kinds of Sub-Armor. Note that you can only equip one Belt, Chain, and Ring at a time. Some types of Sub-Armor encompass multiple roles.
 
-**Belts**: Increases defense, plain and simple.
+**Belts**: Increases defense, usually by a large amount.
 
 **Chains**: Increases elemental resistances, reducing the damage taken from certain sources.
 

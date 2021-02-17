@@ -23,12 +23,10 @@ MP (or Magic Points) is a resource used exclusively for keybrands, most attacks 
 
 Unlike mana, MP does not naturally regenerate, but you can restore it by picking up MP orbs or using Ethers.
 
-You start with 100MP, but you can increase it by 25 up to a maximum of 300MP using items that drop from certain bosses. Keep in mind that each of these items can only be used once per player.
+You start with 100MP, but you can increase it by 25 up to a maximum of 300MP using craftable Charged Crystals. Keep in mind that each of these items can only be used once per player.
 
 ![](https://i.imgur.com/qGZjZeY.png)
 
 If you run out of MP, the MP bar will turn red, signifying that MP Charge is active. During MP Charge, you will be unable to use attacks and abilities that consume MP.
 
-By default, MP Charge lasts for 30 seconds, no matter how much max MP you have, but you can reduce the time needed to recharge with certain attached abilities. You can also use Ethers to reduce the **current** MP Charge duration, and Turbo-Ethers immediately recharge the MP gauge.
-
-Note that abilities that increase recharge speed will only take effect if the ability was active at the time you ran out of MP. This is for balancing reasons.
+By default, MP Charge lasts for 20 seconds, no matter how much max MP you have, but you can increase the recharge rate with certain attached abilities. You can also use Ethers to reduce the **current** MP Charge duration, and Turbo-Ethers immediately recharge the MP gauge.

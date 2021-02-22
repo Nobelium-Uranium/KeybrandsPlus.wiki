@@ -6,7 +6,7 @@ This is not the place to look for [other crafting materials](https://github.com/
 
 Note that an enemy will only ever drop one type of synthesis material. The exceptions to this are materials listed in Other.
 
-As Treasure Chests are currently unimplemented, you won't be able to obtain any materials from them.
+Treasure Chests are currently unable to drop any synthesis materials aside from Zenithite.
 
 Table of Contents:
 * [Mythical](#mythical)

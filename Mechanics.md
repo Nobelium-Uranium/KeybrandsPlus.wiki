@@ -16,7 +16,7 @@ Sub-Armor refers to equipable accessories that enhance offensive or defensive st
 
 **Regalia**: Counts as a Belt, Chain, and Ring. Greatly increases defense, elemental resistances, and damage with keybrands.
 
-**Special**: Doesn't take up any particular Sub-Armor slot, but can't be equipped if all Sub-Armor slots are already occupied, and likewise other Sub-Armor can't be equipped if 2 slot types are occupied with the special Sub-Armor equipped. They offer a variety of effects, rather than just a singular stat or two.
+**Special**: Doesn't take up any particular Sub-Armor slot, but can't be equipped if all Sub-Armor slots are already occupied, and likewise other Sub-Armor can't be equipped if 2 slot types are occupied with the special Sub-Armor equipped. In summary, it's a wildcard Sub-Armor variant that can offer a variety of effects, rather than just a singular stat or two.
 
 ## MP
 ![](https://i.imgur.com/59secnx.png)

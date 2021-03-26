@@ -242,7 +242,7 @@ If Lost Illusions are no longer able to be obtained normally, the Keybrand Maste
 ### Zenithite
 All non-boss enemies in Hardmode (<1% pre-Plantera, 1% post-Plantera, 5% post-ML), Treasure Chests (1% pre-ML, 10% post-ML)
 
-Note: Zenithite dropped from non-boss enemies are reduced to 20% of their original chance while a boss is alive
+Note: Non-boss enemies drop Zenithite at a significantly reduced chance while a boss is alive
 ### Zenithite+
 Only found as very rare loot in chests (not Treasure Chests) and as rewards for doing various usually difficult challenges
 

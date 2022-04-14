@@ -244,6 +244,6 @@ All non-boss enemies in Hardmode (0.0125% pre-Plantera, 0.5% post-Plantera, 1% p
 
 Note: Non-boss enemies drop Zenithite at a significantly reduced chance while a boss is alive
 ### Zenithite+
-Only found as very rare loot in chests (not Treasure Chests) and as rewards for doing various usually difficult challenges
+Found as very rare loot in chests and as rewards for doing various usually difficult challenges
 
-There are more than 7 Zenithite+, but they are **not renewable**
+More can be found from Treasure Chests, having a 1 in 256 chance to replace the normal Zenithite drop

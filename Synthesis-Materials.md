@@ -240,7 +240,7 @@ You will also obtain a Manifest Illusion if the boss in question has never been 
 
 If Lost Illusions are no longer able to be obtained normally, the Keybrand Master will sell them for 5000 Munny each
 ### Zenithite
-All non-boss enemies in Hardmode (0.0125% pre-Plantera, 0.5% post-Plantera, 1% post-ML), Treasure Chests (1% pre-ML, 10% post-ML)
+All non-boss enemies in Hardmode (0.001% pre-Plantera, 0.25% post-Plantera, 0.5% post-ML), Treasure Chests (0.5% pre-ML, 5% post-ML)
 
 Note: Non-boss enemies drop Zenithite at a significantly reduced chance while a boss is alive
 ### Zenithite+
